@@ -1,0 +1,17 @@
+name: edumind-ai-backend
+services:
+  web:
+    build: .
+    start: python app.py
+    envVars:
+      - key: FLASK_ENV
+        scope: all
+        value: production
+      - key: MONGODB_URI
+        scope: all
+      - key: OPENAI_API_KEY
+        scope: all
+      - key: SECRET_KEY
+        scope: all
+      - key: JWT_SECRET_KEY
+        scope: all
